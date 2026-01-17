@@ -1,0 +1,60 @@
+.admin-panel {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(135deg, #e7f4ff 0%, #d1e7ff 100%);
+  border-radius: 12px;
+  border: 2px solid #3498db;
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.2);
+  transition: all 0.3s ease;
+}
+
+.admin-panel:hover {
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.3);
+  transform: translateY(-2px);
+}
+
+.admin-panel__title {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+}
+
+.admin-panel__content {
+  color: #34495e;
+  line-height: 1.6;
+}
+
+.admin-panel__content p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.admin-panel__content strong {
+  color: #2c3e50;
+}
+
+.admin-panel__email {
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #3498db;
+}
+
+.admin-panel__roles {
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #2ecc71;
+}
+
+.admin-panel__unauthorized {
+  color: #7f8c8d;
+  font-style: italic;
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+}
